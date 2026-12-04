@@ -1,0 +1,12 @@
+CONFIDENTIAL COMPANY DOCUMENT
+
+Employee ID: EMP101
+Department: Finance
+Access Level: Authorized
+Transaction ID: TXN2026001
+Transaction Amount: Rs. 50000
+Document Status: Original
+Date: 04-12-2026
+
+This is a simulated document created for
+DFIT digital forensic investigation testing.

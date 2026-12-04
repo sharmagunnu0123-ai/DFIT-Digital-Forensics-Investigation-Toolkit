@@ -1,0 +1,34 @@
+# Python environment
+.venv/
+venv/
+PORTABLE_PYTHON/
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+
+# Private investigation data
+DATABASE/
+EVIDENCE/
+REPORTS/
+
+# Backup files
+CODE_BACKUPS/
+*_backup.py
+app_recovery.py
+
+# Sensitive information
+.env
+.env.*
+.streamlit/secrets.toml
+
+# Editor and system files
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.log
+*.bak
